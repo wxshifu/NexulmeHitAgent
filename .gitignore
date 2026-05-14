@@ -1,0 +1,9 @@
+.env
+input/
+output/
+__pycache__/
+*.pyc
+.venv/
+env/
+*.pdf
+.DS_Store
